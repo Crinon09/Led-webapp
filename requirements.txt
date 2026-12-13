@@ -1,0 +1,1 @@
+# Nessuna dipendenza esterna richiesta (utilizza la libreria standard di Python)
